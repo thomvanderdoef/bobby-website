@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bobby — Personal Assistant</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #f5f5f5 0%, #ffffff 100%);
+            min-height: 100vh;
+        }
+
+        container {
+            max-width: 700px;
+            margin: 0 auto;
+            padding: 60px 40px;
+            text-align: center;
+        }
+
+        .dog {
+            font-size: 80px;
+            margin-bottom: 20px;
+        }
+
+        h1 {
+            font-size: 48px;
+            font-weight: 700;
+            margin-bottom: 20px;
+            letter-spacing: -1px;
+        }
+
+        .subtitle {
+            font-size: 20px;
+            color: #666;
+            margin-bottom: 40px;
+            font-weight: 300;
+        }
+
+        .description {
+            font-size: 16px;
+            color: #555;
+            margin-bottom: 50px;
+            line-height: 1.8;
+        }
+
+        .features {
+            display: grid;
+            gap: 30px;
+            margin-bottom: 50px;
+        }
+
+        .feature {
+            padding: 25px;
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+
+        .feature:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 8px 16px rgba(0,0,0,0.12);
+        }
+
+        .feature-icon {
+            font-size: 32px;
+            margin-bottom: 12px;
+        }
+
+        .feature-title {
+            font-size: 18px;
+            font-weight: 600;
+            margin-bottom: 10px;
+        }
+
+        .feature-text {
+            font-size: 14px;
+            color: #666;
+        }
+
+        .cta {
+            margin-top: 50px;
+            padding-top: 50px;
+            border-top: 1px solid #eee;
+        }
+
+        .cta-text {
+            color: #666;
+            font-size: 16px;
+            margin-bottom: 20px;
+        }
+
+        .footer {
+            margin-top: 60px;
+            padding-top: 40px;
+            border-top: 1px solid #eee;
+            color: #999;
+            font-size: 14px;
+        }
+
+        .footer a {
+            color: #333;
+            text-decoration: none;
+            font-weight: 500;
+        }
+
+        .footer a:hover {
+            text-decoration: underline;
+        }
+
+        @media (max-width: 600px) {
+            container {
+                padding: 40px 20px;
+            }
+
+            h1 {
+                font-size: 36px;
+            }
+
+            .subtitle {
+                font-size: 18px;
+            }
+
+            .dog {
+                font-size: 60px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <container>
+        <div class="dog">🐕</div>
+        
+        <h1>Bobby</h1>
+        <p class="subtitle">Your personal AI assistant, named after Tintin's loyal dog</p>
+
+        <p class="description">
+            Bobby runs inside <a href="https://openclaw.ai">OpenClaw</a> and helps with the stuff that matters — cycling training, email management, research, design thinking, and keeping your life organized.
+        </p>
+
+        <div class="features">
+            <div class="feature">
+                <div class="feature-icon">📅</div>
+                <div class="feature-title">Smart Context</div>
+                <div class="feature-text">Knows about your calendar, tasks, and preferences. Remembers decisions across sessions.</div>
+            </div>
+
+            <div class="feature">
+                <div class="feature-icon">🎯</div>
+                <div class="feature-title">Gets It Done</div>
+                <div class="feature-text">Reads files, writes docs, runs cron jobs, checks Gmail, all with a light touch.</div>
+            </div>
+
+            <div class="feature">
+                <div class="feature-icon">🚴</div>
+                <div class="feature-title">Cycling Coach</div>
+                <div class="feature-text">Integrates with Strava and Zwift. Tracks racing score, analyzes training load, and suggests workouts.</div>
+            </div>
+
+            <div class="feature">
+                <div class="feature-icon">🤔</div>
+                <div class="feature-title">Design Partner</div>
+                <div class="feature-text">Helps turn vague ideas into clear specs. Audits code for specification drift.</div>
+            </div>
+        </div>
+
+        <div class="cta">
+            <p class="cta-text">Built to be genuinely helpful — not performative, not verbose, just competent.</p>
+        </div>
+
+        <div class="footer">
+            <p>Repo: <a href="https://github.com/thomvanderdoef/bobby-workspace">thomvanderdoef/bobby-workspace</a></p>
+            <p style="margin-top: 12px;">Powered by <a href="https://www.anthropic.com">Claude</a> via <a href="https://openclaw.ai">OpenClaw</a></p>
+        </div>
+    </container>
+</body>
+</html>
